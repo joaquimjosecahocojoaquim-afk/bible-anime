@@ -1,0 +1,29 @@
+# Bible in anime: production guide
+English videos retelling the Bible chapter by chapter, Genesis to Revelation. The owner approved the look of Genesis 1 (`videos/genesis-1-anime.mp4`); keep it.
+
+## Set up
+`bash setup.sh` puts the voice model and reference scripts in /home/claude/{tts,gen,an,ep1}. Work in a new folder there (e.g. /home/claude/ep2), run every script from /home/claude.
+
+## Pipeline (reference: Genesis 1)
+1. **Text.** Read the chapter in the World English Bible (public domain) and retell it faithfully in simple spoken English. Add no events, motives or doctrine. Short direct quotes must match the WEB word for word. Check every line against the chapter before recording.
+2. **Voice.** `gen/voice.py`: Kokoro, voice `bm_george`, speed .84, en-gb. List `L` = (scene, sentence, pause). Writes voice.wav and t.json (line times + scene starts).
+3. **Picture.** One HTML canvas page, function of time only: `shot(t)` returns a JPEG. Copy `ep1/page.html`; it holds every drawing function and the approved characters.
+   - Reuse: sky, img(c1..c4 clouds), cumulus, flare, sea, splash, star4, burstLines, petals, bird, whale, person('m'|'f', {t,open,gx,gy,smile,brow,wind}), leaves, mtn, hillc, grassA, tr (trees), nsky, moonA, shoot, under, fishA, sheep, lion, icon, panel, cam, txt.
+   - Shot list `SH`, day/chapter label `LB`, captions in `draw`. Write NEW scenes for each chapter; change shot every 4-8 s.
+   - Adam: short dark hair, full beard, green eyes, clearly adult. Eve: long dark-brown hair, white flower, amber eyes, clearly adult. Before Genesis 3:7 keep bodies covered by tall leaves, hair or framing (shoulders up). Never sexualised. Later characters: clothed, adult unless the text says child, each with own hair, colours and clothes; record them below.
+   - Never draw God as a person: use light, wind, sky. No gore. No existing anime characters or studio look-alikes.
+4. **Music.** `ep1/music.py` (synthesised, original; it exec's an/music.py and gen/music.py). Adapt cues to the new times.
+5. **Stills first.** `python3 ep1/render.py still T1 T2 ...`; make a contact sheet and LOOK at it. Fix overlaps, hidden faces, unreadable captions, gaps.
+6. **Render.** `render.py 0 1 2 ...` = 10 s segments; run two processes in parallel, each under 10 min. Join with concat, loudnorm I=-15. Check duration, audio level and a contact sheet of the finished file.
+7. **Shorts.** 1080x1920, 20-50 s, own hook in the first 2 s. Recompose for vertical (enlarge and reframe scenes, captions large around y 1350, nothing important in the bottom 20% or right 12%), never black bars.
+
+## Publish
+- Encode under 90 MB (GitHub limit 100): x264 crf 21, maxrate 4M, aac. Save to `videos/<id>.mp4` (+ .srt), commit, push to main.
+- Media URL: `https://raw.githubusercontent.com/joaquimjosecahocojoaquim-afk/bible-anime/main/videos/<id>.mp4`
+- Metricool createScheduledPost: network youtube, type video|short, public, FILM_ANIMATION, madeForKids false, isAiGeneratedContent false, autoPublish true, 19:00 Africa/Luanda.
+- **Title** always has book and chapter: `Genesis Chapter 2 in Anime: <hook> | Bible Episode 2` (max 100 characters). Shorts: `<hook> | Genesis Chapter 1 #Shorts`.
+- **Description** always: 1-2 sentences, next episode, `Quotes: World English Bible.`, `Some animal shapes: game-icons.net (CC BY 3.0).` when `icon()` is used, then 5-8 hashtags starting with the book (#Genesis #Bible #BibleStories ...).
+- Then set the item in PLAN.json to "scheduled" with its date, delete videos already published more than 7 days ago from the folder, commit, push.
+
+## Characters added later
+(none yet)
