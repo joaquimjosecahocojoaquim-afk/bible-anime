@@ -3,7 +3,7 @@
  "rule": "One publication per day, alternating Short and full episode, in Bible order. Take the first item with status 'todo'. After Genesis 4 keep adding: episode for the next chapter, then a Short from it. Chapters that are only genealogy, law or lists may be merged with a neighbour (title: 'Genesis Chapters 10-11').",
  "items": [
   {"id": "genesis-1", "type": "video", "book": "Genesis", "chapter": "1", "status": "scheduled", "date": "2026-12-30"},
-  {"id": "genesis-1-short-light", "type": "short", "book": "Genesis", "chapter": "1", "idea": "Let there be light (Genesis 1:1-5), 25-40 s", "status": "todo"},
+  {"id": "genesis-1-short-light", "type": "short", "book": "Genesis", "chapter": "1", "idea": "Let there be light (Genesis 1:1-5), 25-40 s", "status": "scheduled", "date": "2026-12-31"},
   {"id": "genesis-2", "type": "video", "book": "Genesis", "chapter": "2", "idea": "Seventh day, Eden, the forbidden tree, naming the animals, creation of Eve. 3-5 min", "status": "todo"},
   {"id": "genesis-2-short", "type": "short", "book": "Genesis", "chapter": "2", "idea": "Adam names the animals, or the creation of Eve", "status": "todo"},
   {"id": "genesis-3", "type": "video", "book": "Genesis", "chapter": "3", "idea": "The serpent, the fruit, the exile from Eden", "status": "todo"},

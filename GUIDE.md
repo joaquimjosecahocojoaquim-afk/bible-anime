@@ -16,6 +16,7 @@ English videos retelling the Bible chapter by chapter, Genesis to Revelation. Th
 5. **Stills first.** `python3 ep1/render.py still T1 T2 ...`; make a contact sheet and LOOK at it. Fix overlaps, hidden faces, unreadable captions, gaps.
 6. **Render.** `render.py 0 1 2 ...` = 10 s segments; run two processes in parallel, each under 10 min. Join with concat, loudnorm I=-15. Check duration, audio level and a contact sheet of the finished file.
 7. **Shorts.** 1080x1920, 20-50 s, own hook in the first 2 s. Recompose for vertical (enlarge and reframe scenes, captions large around y 1350, nothing important in the bottom 20% or right 12%), never black bars.
+   - Reference: `s1/` (Genesis 1 Short, native 1080x1920). `s1/build.sh` joins the drawing functions of ep1 with `s1/scenes.js`; `s1/sheet.sh T1 T2 ...` makes a contact sheet. Reuse helpers rib, swell, seaV, rays, vc, capt, T1; write new scenes. WEB text for checking: npm package `world-english-bible` (json/genesis.json).
 
 ## Publish
 - Encode under 90 MB (GitHub limit 100): x264 crf 21, maxrate 4M, aac. Save to `videos/<id>.mp4` (+ .srt), commit, push to main.
