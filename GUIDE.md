@@ -31,3 +31,6 @@ The channel is called **AniScripture** ("The Bible in anime, chapter by chapter"
 
 ## Characters added later
 (none yet)
+
+## Metricool free plan limit
+Only 20 posts are PUBLISHED per calendar month (resets on the 1st); more can be scheduled but will not go out. Before scheduling, count this account's posts for the target month (PLAN.json dates). If the new one would be number 21 or later and the owner has not said he has a paid plan, still make and save the video, but tell the owner clearly that it will not publish by itself and that he can upload it by hand or upgrade.
