@@ -1,6 +1,9 @@
 # Bible in anime: production guide
 English videos retelling the Bible chapter by chapter, Genesis to Revelation. The owner approved the look of Genesis 1 (`videos/genesis-1-anime.mp4`); keep it.
 
+## Channel
+The channel is called **AniScripture** ("The Bible in anime, chapter by chapter"); logo, banner and `brand/make.py` (mark(), word(), thumb()) are in `brand/`. Every full episode also gets a 1280x720 thumbnail in the style of `brand/genesis-1-thumbnail.jpg`: book name in gold letters, CHAPTER N label, one or two large, uncovered faces. Save it as `brand/<id>-thumbnail.jpg`, LOOK at it, pass its raw URL as `videoThumbnailUrl` when scheduling, and send it to the owner too. If Metricool rejects the thumbnail, schedule without it and tell the owner.
+
 ## Set up
 `bash setup.sh` puts the voice model and reference scripts in /home/claude/{tts,gen,an,ep1}. Work in a new folder there (e.g. /home/claude/ep2), run every script from /home/claude.
 
