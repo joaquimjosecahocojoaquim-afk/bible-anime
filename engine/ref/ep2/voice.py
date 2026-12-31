@@ -1,0 +1,16 @@
+src=open('gen/voice.py').read()
+L=[(0,"Genesis, chapter two.",1.3),(0,"The heavens, the earth, and all their vast array were finished.",1.5),
+(1,"On the seventh day, God finished the work He had done,",.2),(1,"and He rested.",1.0),(1,"God blessed the seventh day, and made it holy,",.2),(1,"because on it He rested from all His work of creation.",1.5),
+(2,"This is the history of the heavens and the earth, when they were created.",.7),(2,"No plant of the field had sprung up yet.",.45),(2,"God had not sent rain on the earth, and there was no man to till the ground.",.7),(2,"But a mist went up from the earth, and watered the whole surface of the ground.",1.4),
+(3,"Then God formed man from the dust of the ground.",.9),(3,"He breathed into his nostrils the breath of life,",.8),(3,"and man became a living soul.",1.7),
+(4,"God planted a garden eastward, in Eden,",.25),(4,"and there He put the man whom He had formed.",.7),(4,"Out of the ground He made every tree grow that is pleasant to the sight, and good for food.",.8),(4,"In the middle of the garden was the tree of life.",.9),(4,"And there, too, was the tree of the knowledge of good and evil.",1.4),
+(5,"A river went out of Eden to water the garden,",.25),(5,"and from there it was parted, and became the source of four rivers.",.6),(5,"The Pishon, which flows through the land of Havilah, where there is gold.",.4),(5,"The Gihon, which flows through the land of Cush.",.4),(5,"The Hiddekel, which flows in front of Assyria.",.4),(5,"And the fourth river, the Euphrates.",1.4),
+(6,"God took the man, and put him into the garden, to cultivate and keep it.",.7),(6,"And God commanded the man, saying,",.5),(6,"You may freely eat of every tree of the garden;",.7),(6,"but you shall not eat of the tree of the knowledge of good and evil;",.6),(6,"for in the day that you eat of it, you will surely die.",1.8),
+(7,"Then God said,",.4),(7,"It is not good for the man to be alone.",.7),(7,"I will make him a helper comparable to him.",1.4),
+(8,"Out of the ground, God formed every animal of the field, and every bird of the sky,",.4),(8,"and brought them to the man, to see what he would call them.",.6),(8,"Whatever the man called every living creature became its name.",.6),(8,"He gave names to all the livestock, to the birds of the sky, and to every animal of the field.",.8),(8,"But for man, there was not found a helper comparable to him.",1.5),
+(9,"Then God caused the man to fall into a deep sleep.",.8),(9,"As the man slept, He took one of his ribs, and closed up the flesh in its place.",.8),(9,"From that rib, God made a woman,",.7),(9,"and brought her to the man.",1.3),
+(10,"The man said,",.4),(10,"This is now bone of my bones, and flesh of my flesh.",.7),(10,"She will be called woman, because she was taken out of Man.",1.4),
+(11,"Therefore a man will leave his father and his mother, and will join with his wife,",.3),(11,"and they will be one flesh.",.9),(11,"The man and his wife were both naked, and they were not ashamed.",1.7),
+(12,"But in the next chapter, the serpent speaks.",.7),(12,"That's next, in Genesis, chapter three.",4.2)]
+a=src.index('L=[(');b=src.index('SR=48000');src=src[:a]+src[b:]
+exec(src.replace('range(1,11)','range(1,13)').replace('gen/','ep2/'))
