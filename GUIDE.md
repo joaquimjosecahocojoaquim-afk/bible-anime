@@ -30,7 +30,13 @@ The channel is called **AniScripture** ("The Bible in anime, chapter by chapter"
 - Then set the item in PLAN.json to "scheduled" with its date, delete videos already published more than 7 days ago from the folder, commit, push.
 
 ## Characters added later
-(none yet)
+- Genesis 2 (no new people): giraffe(), owl(), parrot() in `ep2/scenes.js`; the serpent is green with yellow eyes (only teased in the end card). The forbidden fruit is a round crimson fruit with a pointed top, not an apple (the text never names it).
+
+## Genesis 2 reference (`ep2/`)
+`ep2/scenes.js` is joined to the ep1 drawing functions by `ep2/build.sh`; `ep2/sheet.sh T1 T2 ...` makes contact sheets; `ep2/thumb.py` makes the thumbnail. Helpers worth reusing: bigTree/bt, palm, cypress, bush (hides bodies), river, falls, backM/backF (from behind), clay, rays, motes, grape/fig/pome, back2. Do not repeat its scenes; write new ones.
+
+## Known issue
+YouTube refused the custom thumbnail of Genesis 1 ("Could not upload video thumbnail"); the video itself was published although Metricool marks it ERROR. Check this again on later posts.
 
 ## Metricool free plan limit
 Only 20 posts are PUBLISHED per calendar month (resets on the 1st); more can be scheduled but will not go out. Before scheduling, count this account's posts for the target month (PLAN.json dates). If the new one would be number 21 or later and the owner has not said he has a paid plan, still make and save the video, but tell the owner clearly that it will not publish by itself and that he can upload it by hand or upgrade.
