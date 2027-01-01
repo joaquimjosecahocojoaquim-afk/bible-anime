@@ -35,6 +35,9 @@ The channel is called **AniScripture** ("The Bible in anime, chapter by chapter"
 ## Genesis 2 reference (`ep2/`)
 `ep2/scenes.js` is joined to the ep1 drawing functions by `ep2/build.sh`; `ep2/sheet.sh T1 T2 ...` makes contact sheets; `ep2/thumb.py` makes the thumbnail. Helpers worth reusing: bigTree/bt, palm, cypress, bush (hides bodies), river, falls, backM/backF (from behind), clay, rays, motes, grape/fig/pome, back2. Do not repeat its scenes; write new ones.
 
+## Genesis 2 Short reference (`s2/`, 1080x1920)
+`s2/build.sh` joins the ep1 drawing functions, the s1 and ep2 helpers and `s2/scenes.js`; `s2/sheet.sh T1 T2 ...` makes contact sheets. New animals, front view: elephant(), stag(), fox(), cowF(), bunny(); flyer() is a bird seen from above. Other helpers: beds() (flower beds that fill the bottom), tagN() (name stamp), born() (clay turning to colour), flower bed for sleep, water reflection. Do not repeat its scenes. On vertical canvases paint backgrounds past the camera path (G/F0 stop at y -900), or old frames show through.
+
 ## Known issue
 YouTube refused the custom thumbnail of Genesis 1 ("Could not upload video thumbnail"); the video itself was published although Metricool marks it ERROR. Check this again on later posts.
 
