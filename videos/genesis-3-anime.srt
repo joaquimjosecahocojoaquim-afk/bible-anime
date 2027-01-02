@@ -1,0 +1,235 @@
+1
+00:00:01,600 --> 00:00:03,956
+Genesis, chapter three.
+
+2
+00:00:05,256 --> 00:00:11,315
+Now the serpent was more subtle than any animal of the field which God had made.
+
+3
+00:00:12,615 --> 00:00:14,390
+He said to the woman,
+
+4
+00:00:14,740 --> 00:00:19,176
+“Has God really said, ‘You shall not eat of any tree of the garden’?”
+
+5
+00:00:20,176 --> 00:00:22,644
+The woman said to the serpent,
+
+6
+00:00:22,994 --> 00:00:26,311
+“We may eat fruit from the trees of the garden,
+
+7
+00:00:26,661 --> 00:00:31,194
+but not the fruit of the tree which is in the middle of the garden.
+
+8
+00:00:31,794 --> 00:00:36,919
+God has said, ‘You shall not eat of it. You shall not touch it, lest you die.’ ”
+
+9
+00:00:38,020 --> 00:00:40,415
+The serpent said to the woman,
+
+10
+00:00:40,815 --> 00:00:42,632
+“You won’t really die,
+
+11
+00:00:43,232 --> 00:00:48,061
+for God knows that in the day you eat it, your eyes will be opened,
+
+12
+00:00:48,411 --> 00:00:51,894
+and you will be like God, knowing good and evil.”
+
+13
+00:00:53,194 --> 00:00:58,943
+The woman saw that the tree was good for food, and that it was a delight to the eyes,
+
+14
+00:00:59,293 --> 00:01:03,417
+and that the tree was to be desired to make one wise.
+
+15
+00:01:04,217 --> 00:01:06,828
+She took some of its fruit, and ate.
+
+16
+00:01:07,828 --> 00:01:12,023
+Then she gave some to her husband with her, and he ate it, too.
+
+17
+00:01:13,523 --> 00:01:18,035
+Their eyes were opened, and they both knew that they were naked.
+
+18
+00:01:18,835 --> 00:01:23,456
+They sewed fig leaves together, and made coverings for themselves.
+
+19
+00:01:24,856 --> 00:01:29,678
+They heard God’s voice, walking in the garden in the cool of the day,
+
+20
+00:01:30,078 --> 00:01:34,212
+and the man and his wife hid themselves among the trees.
+
+21
+00:01:35,112 --> 00:01:38,108
+God called to the man, and said to him,
+
+22
+00:01:38,608 --> 00:01:40,034
+“Where are you?”
+
+23
+00:01:41,334 --> 00:01:42,644
+The man said,
+
+24
+00:01:42,994 --> 00:01:49,813
+“I heard your voice in the garden, and I was afraid, because I was naked; so I hid myself.”
+
+25
+00:01:50,913 --> 00:01:52,000
+God said,
+
+26
+00:01:52,350 --> 00:01:54,727
+“Who told you that you were naked?
+
+27
+00:01:55,327 --> 00:01:59,693
+Have you eaten from the tree that I commanded you not to eat from?”
+
+28
+00:02:00,593 --> 00:02:01,903
+The man said,
+
+29
+00:02:02,253 --> 00:02:07,860
+“The woman whom you gave to be with me, she gave me fruit from the tree, and I ate it.”
+
+30
+00:02:08,760 --> 00:02:10,735
+God said to the woman,
+
+31
+00:02:11,085 --> 00:02:12,392
+“What have you done?”
+
+32
+00:02:13,192 --> 00:02:14,494
+The woman said,
+
+33
+00:02:14,844 --> 00:02:17,886
+“The serpent deceived me, and I ate.”
+
+34
+00:02:19,286 --> 00:02:21,417
+God said to the serpent,
+
+35
+00:02:21,817 --> 00:02:28,517
+“Because you have done this, you are cursed above all livestock, and above every animal of the field.
+
+36
+00:02:29,017 --> 00:02:34,142
+You shall go on your belly and you shall eat dust all the days of your life.
+
+37
+00:02:34,842 --> 00:02:41,394
+I will put hostility between you and the woman, and between your offspring and her offspring.
+
+38
+00:02:41,994 --> 00:02:45,559
+He will bruise your head, and you will bruise his heel.”
+
+39
+00:02:46,959 --> 00:02:48,595
+To the woman He said,
+
+40
+00:02:48,995 --> 00:02:52,934
+“I will greatly multiply your pain in childbirth.
+
+41
+00:02:53,384 --> 00:02:56,093
+You will bear children in pain.
+
+42
+00:02:56,593 --> 00:03:01,124
+Your desire will be for your husband, and he will rule over you.”
+
+43
+00:03:02,324 --> 00:03:08,445
+Because Adam had listened to his wife’s voice, and ate from the tree, God said to him,
+
+44
+00:03:08,945 --> 00:03:11,567
+“…the ground is cursed for your sake.
+
+45
+00:03:12,167 --> 00:03:16,641
+You will eat from it with much labor all the days of your life.
+
+46
+00:03:17,141 --> 00:03:20,366
+It will yield thorns and thistles to you; …
+
+47
+00:03:20,866 --> 00:03:25,943
+You will eat bread by the sweat of your face until you return to the ground, …
+
+48
+00:03:26,443 --> 00:03:29,712
+For you are dust, and you shall return to dust.”
+
+49
+00:03:31,312 --> 00:03:36,563
+The man called his wife Eve, because she would be the mother of all the living.
+
+50
+00:03:37,363 --> 00:03:43,296
+God made garments of animal skins for Adam and for his wife, and clothed them.
+
+51
+00:03:44,596 --> 00:03:45,683
+God said,
+
+52
+00:03:46,083 --> 00:03:51,208
+“Behold, the man has become like one of us, knowing good and evil.
+
+53
+00:03:51,808 --> 00:03:58,677
+Now, lest he reach out his hand, and also take of the tree of life, and eat, and live forever—”
+
+54
+00:03:59,577 --> 00:04:06,158
+Therefore God sent him out from the garden of Eden, to till the ground from which he was taken.
+
+55
+00:04:07,158 --> 00:04:08,868
+So He drove out the man,
+
+56
+00:04:09,468 --> 00:04:13,675
+and He placed cherubim at the east of the garden of Eden,
+
+57
+00:04:14,175 --> 00:04:20,027
+and a flaming sword which turned every way, to guard the way to the tree of life.
+
+58
+00:04:21,827 --> 00:04:25,939
+Outside the garden, two brothers will bring their offerings.
+
+59
+00:04:26,639 --> 00:04:29,887
+That’s next, in Genesis, chapter four.
