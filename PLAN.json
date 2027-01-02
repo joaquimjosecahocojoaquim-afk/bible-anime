@@ -6,7 +6,7 @@
   {"id": "genesis-1-short-light", "type": "short", "book": "Genesis", "chapter": "1", "idea": "Let there be light (Genesis 1:1-5), 25-40 s", "status": "scheduled", "date": "2026-12-31"},
   {"id": "genesis-2", "type": "video", "book": "Genesis", "chapter": "2", "idea": "Seventh day, Eden, the forbidden tree, naming the animals, creation of Eve. 3-5 min", "status": "scheduled", "date": "2027-01-01"},
   {"id": "genesis-2-short-names", "type": "short", "book": "Genesis", "chapter": "2", "idea": "Adam names the animals (Genesis 2:19-21)", "status": "scheduled", "date": "2027-01-02"},
-  {"id": "genesis-3", "type": "video", "book": "Genesis", "chapter": "3", "idea": "The serpent, the fruit, the exile from Eden", "status": "todo"},
+  {"id": "genesis-3", "type": "video", "book": "Genesis", "chapter": "3", "idea": "The serpent, the fruit, the exile from Eden", "status": "scheduled", "date": "2027-01-03"},
   {"id": "genesis-3-short", "type": "short", "book": "Genesis", "chapter": "3", "status": "todo"},
   {"id": "genesis-4", "type": "video", "book": "Genesis", "chapter": "4", "idea": "Cain and Abel (no blood or gore: silhouettes, shadow, sound)", "status": "todo"}
  ]

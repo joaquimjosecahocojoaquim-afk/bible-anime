@@ -32,6 +32,11 @@ The channel is called **AniScripture** ("The Bible in anime, chapter by chapter"
 ## Characters added later
 - Genesis 2 (no new people): giraffe(), owl(), parrot() in `ep2/scenes.js`; the serpent is green with yellow eyes (only teased in the end card). The forbidden fruit is a round crimson fruit with a pointed top, not an apple (the text never names it).
 
+- Genesis 3: from 3:7 Adam (one-shoulder) and Eve wear green fig leaves (`wearF`); from 3:21 brown skin garments with a cream fur collar (`wearS`). Keep `wearS` for them in Genesis 4. Serpent: green, pale belly, yellow slit eyes. Cherubim: four golden wings around a light, no human face.
+
+## Genesis 3 reference (`ep3/`)
+`ep3/build.py` joins ep1 drawing functions + ep2 helpers + `helpers.js` + `shots.js` + `tail.js` (it also adds the `wear` option to person()); `ep3/sheet.sh T1 T2 ...` makes contact sheets; `thumb.py` makes the thumbnail. New helpers: sHead/sFace (serpent side/front), snake(path), hold/reachH (hands), forb (fruit, bite 1|2), figLeaf, folk (full figure from behind, walking), cherub, flameS, thistle, thorn, trunk, tears, fan. Kokoro takes about 7 min for 59 lines: run voice.py in the background. Do not repeat its scenes.
+
 ## Genesis 2 reference (`ep2/`)
 `ep2/scenes.js` is joined to the ep1 drawing functions by `ep2/build.sh`; `ep2/sheet.sh T1 T2 ...` makes contact sheets; `ep2/thumb.py` makes the thumbnail. Helpers worth reusing: bigTree/bt, palm, cypress, bush (hides bodies), river, falls, backM/backF (from behind), clay, rays, motes, grape/fig/pome, back2. Do not repeat its scenes; write new ones.
 
@@ -40,6 +45,8 @@ The channel is called **AniScripture** ("The Bible in anime, chapter by chapter"
 
 ## Known issue
 YouTube refused the custom thumbnail of Genesis 1 ("Could not upload video thumbnail"); the video itself was published although Metricool marks it ERROR. Check this again on later posts.
+
+Genesis 2 (2027-01-01) had the same thumbnail warning and was published too: the cause is probably that the channel has no verified phone number (youtube.com/verify). Keep sending the thumbnail to the owner.
 
 ## Metricool free plan limit
 Only 20 posts are PUBLISHED per calendar month (resets on the 1st); more can be scheduled but will not go out. Before scheduling, count this account's posts for the target month (PLAN.json dates). If the new one would be number 21 or later and the owner has not said he has a paid plan, still make and save the video, but tell the owner clearly that it will not publish by itself and that he can upload it by hand or upgrade.
